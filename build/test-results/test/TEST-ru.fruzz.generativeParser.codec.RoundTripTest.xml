@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.fruzz.generativeParser.codec.RoundTripTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-06-07T17:19:21.408Z" hostname="DESKTOP-TF68QTU" time="0.019">
+  <properties/>
+  <testcase name="encodedStreamDecodesBackToOriginal()" classname="ru.fruzz.generativeParser.codec.RoundTripTest" time="0.002"/>
+  <testcase name="singleFieldSchemaRoundTrips()" classname="ru.fruzz.generativeParser.codec.RoundTripTest" time="0.001"/>
+  <testcase name="missingFieldOnEncodeIsTreatedAsEmpty()" classname="ru.fruzz.generativeParser.codec.RoundTripTest" time="0.001"/>
+  <testcase name="worksWithVariousFieldContents()" classname="ru.fruzz.generativeParser.codec.RoundTripTest" time="0.001"/>
+  <testcase name="streamIsLowercaseHex()" classname="ru.fruzz.generativeParser.codec.RoundTripTest" time="0.001"/>
+  <testcase name="wrongTokenProducesGarbledRecordWithoutThrowing()" classname="ru.fruzz.generativeParser.codec.RoundTripTest" time="0.002"/>
+  <testcase name="garbageHexInputDoesNotCrash()" classname="ru.fruzz.generativeParser.codec.RoundTripTest" time="0.002"/>
+  <testcase name="differentTokensProduceDifferentStreams()" classname="ru.fruzz.generativeParser.codec.RoundTripTest" time="0.001"/>
+  <testcase name="streamLengthIsStableAcrossTokens()" classname="ru.fruzz.generativeParser.codec.RoundTripTest" time="0.001"/>
+  <testcase name="truncatedStreamProducesShortenedValuesWithoutThrowing()" classname="ru.fruzz.generativeParser.codec.RoundTripTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

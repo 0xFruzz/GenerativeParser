@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.fruzz.generativeParser.codec.HexCodecTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-06-07T17:19:21.402Z" hostname="DESKTOP-TF68QTU" time="0.005">
+  <properties/>
+  <testcase name="encodeProducesLowercaseHex()" classname="ru.fruzz.generativeParser.codec.HexCodecTest" time="0.0"/>
+  <testcase name="decodeOfOddLengthDropsTrailingNibble()" classname="ru.fruzz.generativeParser.codec.HexCodecTest" time="0.001"/>
+  <testcase name="decodeIsLenientOnNonHex()" classname="ru.fruzz.generativeParser.codec.HexCodecTest" time="0.001"/>
+  <testcase name="encodeAndDecodeRoundTrips()" classname="ru.fruzz.generativeParser.codec.HexCodecTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

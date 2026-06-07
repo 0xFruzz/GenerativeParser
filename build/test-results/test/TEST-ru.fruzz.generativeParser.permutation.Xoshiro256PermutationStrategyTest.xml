@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.fruzz.generativeParser.permutation.Xoshiro256PermutationStrategyTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-06-07T17:19:21.439Z" hostname="DESKTOP-TF68QTU" time="0.008">
+  <properties/>
+  <testcase name="singleCharTokenChangeReshufflesPermutation()" classname="ru.fruzz.generativeParser.permutation.Xoshiro256PermutationStrategyTest" time="0.0"/>
+  <testcase name="differentTokensProduceDifferentPermutations()" classname="ru.fruzz.generativeParser.permutation.Xoshiro256PermutationStrategyTest" time="0.0"/>
+  <testcase name="zeroAndOneLengthAreIdentity()" classname="ru.fruzz.generativeParser.permutation.Xoshiro256PermutationStrategyTest" time="0.002"/>
+  <testcase name="permutationIsValidBijection()" classname="ru.fruzz.generativeParser.permutation.Xoshiro256PermutationStrategyTest" time="0.003"/>
+  <testcase name="sameTokenProducesSamePermutation()" classname="ru.fruzz.generativeParser.permutation.Xoshiro256PermutationStrategyTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

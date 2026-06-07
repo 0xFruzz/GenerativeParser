@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.fruzz.generativeParser.mask.Xoshiro256XorMaskStrategyTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-06-07T17:19:21.427Z" hostname="DESKTOP-TF68QTU" time="0.005">
+  <properties/>
+  <testcase name="differentTokensProduceDifferentMasks()" classname="ru.fruzz.generativeParser.mask.Xoshiro256XorMaskStrategyTest" time="0.001"/>
+  <testcase name="maskHasSomeEntropy()" classname="ru.fruzz.generativeParser.mask.Xoshiro256XorMaskStrategyTest" time="0.001"/>
+  <testcase name="zeroLengthReturnsEmpty()" classname="ru.fruzz.generativeParser.mask.Xoshiro256XorMaskStrategyTest" time="0.0"/>
+  <testcase name="sameTokenProducesSameMask()" classname="ru.fruzz.generativeParser.mask.Xoshiro256XorMaskStrategyTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

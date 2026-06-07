@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.fruzz.generativeParser.mutation.XorPermuteHexMutationTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-06-07T17:19:21.433Z" hostname="DESKTOP-TF68QTU" time="0.005">
+  <properties/>
+  <testcase name="outputIsHexAndDoubleLength()" classname="ru.fruzz.generativeParser.mutation.XorPermuteHexMutationTest" time="0.001"/>
+  <testcase name="mutateThenDemutateRoundTrips()" classname="ru.fruzz.generativeParser.mutation.XorPermuteHexMutationTest" time="0.001"/>
+  <testcase name="wrongTokenDoesNotRecoverInput()" classname="ru.fruzz.generativeParser.mutation.XorPermuteHexMutationTest" time="0.001"/>
+  <testcase name="differentTokensProduceDifferentMutation()" classname="ru.fruzz.generativeParser.mutation.XorPermuteHexMutationTest" time="0.0"/>
+  <testcase name="zeroInputProducesNonZeroOutputBecauseOfXor()" classname="ru.fruzz.generativeParser.mutation.XorPermuteHexMutationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
